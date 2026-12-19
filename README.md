@@ -84,7 +84,7 @@
 ---
 
 11. ## Deploy In VPS or PC
-- You need to Install git,ffmpeg,curl,nodejs,yarn with pm2 
+- You need to Install git,ffmpeg,curl,nodejs with pm2 
    1. Install git ffmpeg curl 
       ``` 
        sudo apt -y update &&  sudo apt -y upgrade 
@@ -96,26 +96,19 @@
       curl -fsSl https://deb.nodesource.com/setup_24.x | sudo bash - && sudo apt -y install nodejs
       ```
   
-   3. Install yarn
+   3. Install pm2
       ```
-      curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add - 
-      echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/sources.list.d/yarn.list
-      sudo apt -y update && sudo apt -y install yarn
-      ```  
-  
-   4. Install pm2
-      ```
-      sudo yarn global add pm2
+      sudo npm install -g pm2
       ```
   
-   5. Clone Repo and install required packages
+   4. Clone Repo and install required packages
       ```
       git clone https://github.com/GlobalTechInfo/Suhail-Md-3.0
       cd Suhail-Md-3.0
       npm install
       ```
 
-   6. Create an env file for ENV. 
+   5. Create an env file for ENV. 
       ```
       touch config.env
       nano config.env
@@ -173,15 +166,10 @@ sudo apt -y install git ffmpeg curl imagemagick webp
 ```
 ```
 sudo apt -y remove nodejs
-curl -fsSl https://deb.nodesource.com/setup_lts.x | sudo bash - && sudo apt -y install nodejs
+curl -fsSl https://deb.nodesource.com/setup_24.x | sudo bash - && sudo apt -y install nodejs
 ```
 ```
-curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add - 
-echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/sources.list.d/yarn.list
-sudo apt -y update && sudo apt -y install yarn
-```
-```
-sudo yarn global add pm2
+sudo npm install -g pm2
 ```
 _Before Cloning It,Make Sure Get Session ID Via Pairing Or Scanning.Add Session ID And Owner Number In config.env And config.js.This Process Can Be Done In Fork Only.After That Clone The Fork And Execute Remaining Commands._
 
