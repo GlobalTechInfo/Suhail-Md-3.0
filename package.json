@@ -13,10 +13,11 @@
     "suhail": "pm2 start . --deep-monitoring --attach --name Suhail",
     "start": "pm2 start . --attach --name Suhail",
     "stop": "pm2 stop Suhail",
-    "check": "node .github/scripts/syntax-check.js && node .github/scripts/check-deps.js && node .github/scripts/contract-check.js",
+    "check": "node .github/scripts/syntax-check.js && node .github/scripts/check-deps.js && node .github/scripts/contract-check.js && node .github/scripts/smoke.js",
     "audit:ci": "npm audit --audit-level=high",
     "verify": "npm run check && npm run audit:ci",
-    "--postinstall": "npx puppeteer@latest install --y"
+    "--postinstall": "npx puppeteer@latest install --y",
+    "bench": "node scripts/bench.mjs"
   },
   "author": "GlobalTechInfo",
   "license": "MIT",

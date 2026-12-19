@@ -5,6 +5,7 @@
 const fs = require("fs");
 const path = require("path");
 const vm = require("vm");
+const { execFileSync } = require("child_process");
 
 const ROOT = path.resolve(__dirname, "..", "..");
 const SKIP = new Set(["node_modules", ".git", "temp", "tmp", "data", ".npm"]);
@@ -24,7 +25,11 @@ walk(ROOT);
 let failed = 0;
 for (const file of files) {
   try {
-    new vm.Script(fs.readFileSync(file, "utf8"), { filename: file });
+    if (file.endsWith(".mjs")) {
+      execFileSync(process.execPath, ["--check", file], { stdio: "pipe" });
+    } else {
+      new vm.Script(fs.readFileSync(file, "utf8"), { filename: file });
+    }
   } catch (err) {
     failed++;
     console.error(`::error file=${path.relative(ROOT, file)}::Syntax error: ${err.message}`);
