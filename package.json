@@ -44,7 +44,7 @@
     "moment-timezone": "^0.5.34",
     "mongoose": "^9.13.6",
     "mumaker": "^2.0.0",
-    "node-cron": "^3.0.3",
+    "node-cron": "^4.6.0",
     "node-fetch": "^2.6.1",
     "node-webpmux": "^3.1.0",
     "performance-now": "^2.1.0",
