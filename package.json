@@ -56,7 +56,7 @@
     "sharp": "^0.35.5",
     "simple-git": "^4.0.2",
     "stickers-formatter": "^1.0.0",
-    "youtubei.js": "9.4.0"
+    "youtubei.js": "18.3.0"
   },
   "directories": {
     "lib": "lib",
