@@ -5,8 +5,8 @@
   "description": "Multi device whatsapp bot.",
   "main": "index.js",
   "type": "commonjs",
-  "--engines": {
-    "node": ">=24.x"
+  "engines": {
+    "node": ">=24.0.0"
   },
   "scripts": {
     "run": "pm2 start . --deep-monitoring --attach --name Suhail",
@@ -93,10 +93,10 @@
     }
   },
   "allowScripts": {
-    "@whiskeysockets/baileys@7.2.4": true,
-    "canvas@2.11.2": true,
-    "protobufjs@7.6.6": true,
-    "sharp@0.35.5": true,
-    "es5-ext@0.10.64": true
+    "@whiskeysockets/baileys": true,
+    "canvas": true,
+    "protobufjs": true,
+    "sharp": true,
+    "es5-ext": true
   }
 }
