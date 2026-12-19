@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "producer": "suhail-pair",
+  "consumer": "Suhail-Md-3.0",
+  "sessionPrefix": "GlobalTechInfo/Suhail-Md_",
+  "requiredCredsKeys": ["noiseKey", "signedIdentityKey", "signedPreKey", "registrationId", "advSecretKey"],
+  "credsEncoding": "bufferjson",
+  "authStore": "node:sqlite"
+}

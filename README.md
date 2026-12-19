@@ -198,5 +198,14 @@ npm start
 - Star ⭐ repo if you like this bot.
 --------
 
+## ✅ Checks before push
+
+Run the same checks CI runs:
+
+```bash
+npm ci
+npm run verify
+```
+
 
 
