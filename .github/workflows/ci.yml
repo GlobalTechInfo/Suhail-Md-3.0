@@ -14,6 +14,8 @@ jobs:
         with:
           node-version: 24
           cache: npm
+      - name: Install system dependencies (node-canvas)
+        run: sudo apt-get update && sudo apt-get install -y libcairo2-dev libpango1.0-dev libjpeg-dev libgif-dev librsvg2-dev
       - run: npm ci
       - run: npm run check
       - run: npm run audit:ci
