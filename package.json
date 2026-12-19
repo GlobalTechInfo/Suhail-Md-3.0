@@ -22,7 +22,7 @@
   "author": "GlobalTechInfo",
   "license": "MIT",
   "dependencies": {
-    "@hapi/boom": "^9.1.4",
+    "@hapi/boom": "^10.0.1",
     "@whiskeysockets/baileys": "^7.2.4",
     "aptoide-scraper": "1.0.1",
     "async-g-i-s": "^1.4.0",
