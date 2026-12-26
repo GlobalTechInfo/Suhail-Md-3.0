@@ -24,7 +24,7 @@
   "dependencies": {
     "@hapi/boom": "^9.1.4",
     "@whiskeysockets/baileys": "^7.2.4",
-    "aptoide-scraper": "1.0.1",
+    "aptoide-scraper": "2.0.1",
     "async-g-i-s": "^1.4.0",
     "axios": "^1.20.0",
     "canvas": "^2.11.2",
