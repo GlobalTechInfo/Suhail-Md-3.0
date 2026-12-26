@@ -34,7 +34,7 @@
     "express": "^4.18.1",
     "file-type": "^21.3.4",
     "form-data": "^4.0.0",
-    "fs-extra": "^10.1.0",
+    "fs-extra": "^11.4.1",
     "google-tts-api": "^2.0.2",
     "human-readable": "^0.2.1",
     "jimp": "^1.6.0",
