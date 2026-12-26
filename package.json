@@ -27,7 +27,7 @@
     "aptoide-scraper": "1.0.1",
     "async-g-i-s": "^1.4.0",
     "axios": "^1.20.0",
-    "canvas": "^2.11.2",
+    "canvas": "^3.2.5",
     "cheerio": "^1.0.0-rc.10",
     "discord-mongoose-economy": "^1.2.0",
     "dotenv": "^16.0.0",
